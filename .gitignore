@@ -1,0 +1,14 @@
+# Environment secrets
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Python & Node artifacts
+backend/.venv/
+**/__pycache__/
+*.pyc
+backend/once_upon_a_time.db
+backend/uploads/
+frontend/node_modules/
+frontend/dist/
